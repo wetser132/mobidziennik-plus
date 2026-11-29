@@ -11,9 +11,9 @@ Darmowe rozszerzenie do przeglądarek **Google Chrome**, które rozbudowuje **mo
 * **Tryb ciemny (`🌙 Tryb ciemny`):** Przycisk w prawym górnym rogu przełączający cały dziennik na ciemny motyw.
 
 ## 🚀 Jak zainstalować? (30 sekund)
-1. Pobierz paczkę `.zip` z zakładki **Releases** po prawej stronie (lub kliknij zielony przycisk **Code → Download ZIP**).
+1. Pobierz paczkę `.zip` z zakładki **Releases** po prawej stronie.
 2. **Wypakuj** pobrany archiwum do zwykłego folderu na komputerze.
-3. Otwórz w przeglądarce adres `chrome://extensions/` (w Edge: `edge://extensions/`).
-4. W prawym górnym rogu włącz **Tryb dewelopera** (*Developer mode*).
-5. Kliknij **Załaduj rozpakowane** (*Load unpacked*) i wskaż wypakowany folder z plikami `manifest.json` oraz `content.js`.
+3. Otwórz w przeglądarce adres `chrome://extensions/`.
+4. W prawym górnym rogu włącz **Tryb dewelopera**.
+5. Kliknij **Załaduj rozpakowane** i wskaż wypakowany folder z plikami `manifest.json` oraz `content.js`.
 6. Odśwież stronę mobiDziennika (`F5`) – gotowe!
