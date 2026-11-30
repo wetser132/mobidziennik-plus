@@ -1,12 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "MobiDziennik - Kalkulator Średniej",
-  "version": "1.0",
-  "description": "Automatycznie oblicza średnią ważoną przedmiotów oraz średnią ogólną w mobiDzienniku. GENEROWANE PRZEZ SZTUCZNA INTELIGENCJĘ!",
+  "name": "MobiDziennik Plus",
+  "version": "2.0.0",
+  "description": "Tryb ciemny, kalkulator ocen, frekwencja i więcej.",
   "content_scripts": [
     {
       "matches": ["*://*.mobidziennik.pl/*"],
-      "js": ["content.js"]
+      "js": ["content.js", "fix_cyfry.js", "kalendarz_dzis.js"],
+      "run_at": "document_idle"
     }
   ]
 }
